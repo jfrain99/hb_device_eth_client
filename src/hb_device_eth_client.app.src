@@ -1,0 +1,8 @@
+{application, hb_device_eth_client, [
+    {description, "Ethereum JSON-RPC AO device"},
+    {vsn, "0.1.0"},
+    {modules, [dev_eth_client]},
+    {registered, []},
+    {applications, [kernel, stdlib]},
+    {env, []}
+]}.
